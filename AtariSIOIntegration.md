@@ -1,10 +1,13 @@
 1. Install AtariSIO according to the documentation.
 2. Install PyRetroPrint:
+
 ```bash
 sudo pip install pyretroprint
 ```
 3. Install PyRetroPrint as the printer handler:
+
 At the atariserver console, press `I` to unload the current printer driver, and then `i` to install a new one.
+
 Choose `raw` for EOL, and then the following command for the file:
 `|pyretroprint -p pdf -P epson -o /tmp/output.pdf`
 
